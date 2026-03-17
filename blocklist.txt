@@ -11,3 +11,9 @@ ytimg.com
 instagram-video.cdninstagram.com
 graph.instagram.com
 i.instagram.com
+youtube.com##ytd-rich-section-renderer:has(ytd-rich-item-renderer a[href^="/shorts"])
+youtube.com##ytd-reel-shelf-renderer
+youtube.com##ytd-guide-entry-renderer a[title="Shorts"]
+youtube.com##ytd-mini-guide-entry-renderer[aria-label="Shorts"]
+youtube.com##a[href^="/shorts"]
+youtube.com##ytd-reel-video-renderer
